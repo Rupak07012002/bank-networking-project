@@ -1,0 +1,3 @@
+# No external dependencies required.
+# The socket-programming scripts use only Python's built-in 'socket' module.
+# Python 3.x is required.
